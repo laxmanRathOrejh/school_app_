@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:webperp_/ui/screen/attendence_screen.dart';
 import 'package:webperp_/ui/screen/calander_screen.dart';
 import 'package:webperp_/ui/screen/contact_screen.dart';
 import 'package:webperp_/ui/screen/curriculum_screen.dart';
@@ -64,7 +65,7 @@ class Dashbord extends StatelessWidget {
       "color": Color(0xffe0e3f3),
       "image": "assets/image/attendance.png",
       "lable": "Attendance",
-      "route": CalanderScreen(),
+      "route": AttendanceCalendar(),
     },
   ];
   @override

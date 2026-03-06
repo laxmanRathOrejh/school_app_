@@ -6,7 +6,6 @@ import 'package:dotted_line/dotted_line.dart';
 
 class StudentProfilScreen extends StatelessWidget {
   final bool fromBottomNav;
-//C:\Users\laxma\OneDrive\Desktop\internship_flutter\webperp_\assets\image\cbse.jpg
   const StudentProfilScreen({super.key, required this.fromBottomNav});
   @override
   Widget build(BuildContext context) {
