@@ -1,0 +1,27 @@
+name: webperp_
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  cached_network_image: ^3.4.1
+  dotted_line: ^3.2.3
+  file_picker: ^10.3.10
+  flutter:
+    sdk: flutter
+  google_fonts: ^8.0.0
+  pin_code_fields: ^9.1.0
+  table_calendar: ^3.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/image/
